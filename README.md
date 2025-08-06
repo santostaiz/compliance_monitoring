@@ -55,6 +55,15 @@ O notebook inclui:
 - Total movimentado por tipo de operação
 
 ---
+## Proximos Passos
+
+Adicionar no notebook:
+- Teste automatizado
+- Adição de SQL
+- Simulação de integração com AWS
+
+---
+
 
 ## Como usar
 
